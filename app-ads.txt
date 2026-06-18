@@ -1,1 +1,3 @@
 google.com, pub-3632395527232725, DIRECT, f08c47fec0942fa0
+yandex.com, 326883415, DIRECT
+yango-ads.com, 326883415, DIRECT
